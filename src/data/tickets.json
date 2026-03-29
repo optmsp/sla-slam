@@ -1,0 +1,260 @@
+{
+  "early": [
+    {
+      "id": "password_reset",
+      "title": "Password Reset",
+      "category": "User Error",
+      "priority": 3,
+      "sla": 3,
+      "flavor": "They swear they didn't change it.",
+      "breachFlavor": "They've now locked out 3 other people trying to help."
+    },
+    {
+      "id": "printer_wont_print",
+      "title": "Printer Won't Print",
+      "category": "Hardware",
+      "priority": 3,
+      "sla": 3,
+      "flavor": "It's always the printer.",
+      "breachFlavor": "The printer is now making a noise that concerns facilities."
+    },
+    {
+      "id": "outlook_slow",
+      "title": "Outlook Is Slow",
+      "category": "Software",
+      "priority": 2,
+      "sla": 2,
+      "flavor": "It's been slow since 2014, but today it's urgent.",
+      "breachFlavor": "They've switched to sending carrier pigeons. More reliable."
+    },
+    {
+      "id": "vpn_wont_connect",
+      "title": "VPN Won't Connect",
+      "category": "Network",
+      "priority": 2,
+      "sla": 2,
+      "flavor": "They're at a Starbucks on hotel wifi.",
+      "breachFlavor": "They've started hotspotting from their kid's tablet."
+    },
+    {
+      "id": "monitor_black",
+      "title": "Monitor Is Black",
+      "category": "Hardware",
+      "priority": 3,
+      "sla": 3,
+      "flavor": "Have you tried turning it on?",
+      "breachFlavor": "They bought a new monitor on the company card."
+    },
+    {
+      "id": "cant_find_file",
+      "title": "Can't Find My File",
+      "category": "User Error",
+      "priority": 3,
+      "sla": 3,
+      "flavor": "It was right here yesterday. On the desktop. The old desktop.",
+      "breachFlavor": "They've recreated it from memory. It's wrong."
+    },
+    {
+      "id": "email_bounce",
+      "title": "Emails Bouncing",
+      "category": "Software",
+      "priority": 2,
+      "sla": 2,
+      "flavor": "They're sending to 'john@company.cm' and can't figure out why.",
+      "breachFlavor": "They've CC'd the CEO on the bounce notification."
+    },
+    {
+      "id": "wifi_slow",
+      "title": "WiFi Is Slow",
+      "category": "Network",
+      "priority": 3,
+      "sla": 3,
+      "flavor": "Everyone in the conference room is streaming Netflix.",
+      "breachFlavor": "They've strung an ethernet cable across the hallway."
+    },
+    {
+      "id": "mouse_not_working",
+      "title": "Mouse Not Working",
+      "category": "Hardware",
+      "priority": 3,
+      "sla": 3,
+      "flavor": "The battery is dead. They don't know it takes batteries.",
+      "breachFlavor": "They've been navigating with keyboard shortcuts. Impressively."
+    },
+    {
+      "id": "teams_no_audio",
+      "title": "No Audio in Teams",
+      "category": "Software",
+      "priority": 2,
+      "sla": 2,
+      "flavor": "They're muted. They're always muted.",
+      "breachFlavor": "The whole meeting heard them complain about the meeting."
+    }
+  ],
+  "mid": [
+    {
+      "id": "whole_office_down",
+      "title": "Whole Office Down",
+      "category": "Network",
+      "priority": 1,
+      "sla": 2,
+      "flavor": "Someone unplugged the switch to charge their phone.",
+      "breachFlavor": "The office has formed a support group."
+    },
+    {
+      "id": "backups_not_running",
+      "title": "Backups Haven't Run",
+      "category": "Software",
+      "priority": 1,
+      "sla": 2,
+      "flavor": "Since... let me check... November.",
+      "breachFlavor": "The auditor just walked in. Great timing."
+    },
+    {
+      "id": "shared_drive_missing",
+      "title": "Shared Drive Missing",
+      "category": "Software",
+      "priority": 2,
+      "sla": 2,
+      "flavor": "It has 10 years of files. No, there's no other copy.",
+      "breachFlavor": "Someone whispered 'disaster recovery' and three people fainted."
+    },
+    {
+      "id": "ceo_cant_print",
+      "title": "CEO Can't Print",
+      "category": "Hardware",
+      "priority": 1,
+      "sla": 1,
+      "flavor": "It's a P3 but it's the CEO, so...",
+      "breachFlavor": "The CEO is now printing from their phone. To your printer."
+    },
+    {
+      "id": "ransomware_popup",
+      "title": "Ransomware Pop-up",
+      "category": "Wildcard",
+      "priority": 1,
+      "sla": 1,
+      "flavor": "They clicked the link. They always click the link.",
+      "breachFlavor": "The wallpaper now says 'YOUR FILES ARE ENCRYPTED' in Comic Sans."
+    },
+    {
+      "id": "server_overheating",
+      "title": "Server Room Hot",
+      "category": "Hardware",
+      "priority": 1,
+      "sla": 2,
+      "flavor": "The AC has been 'temporarily' off for maintenance since Tuesday.",
+      "breachFlavor": "You can now cook eggs on the rack mount."
+    },
+    {
+      "id": "license_expired",
+      "title": "Software License Expired",
+      "category": "Software",
+      "priority": 2,
+      "sla": 2,
+      "flavor": "The renewal email went to an employee who left in 2023.",
+      "breachFlavor": "Accounting wants to know why you bought it again."
+    },
+    {
+      "id": "phishing_campaign",
+      "title": "Phishing Emails Flooding In",
+      "category": "Wildcard",
+      "priority": 1,
+      "sla": 2,
+      "flavor": "Half the company thinks they won a gift card.",
+      "breachFlavor": "Three people entered their credentials. One entered their SSN."
+    },
+    {
+      "id": "new_hire_no_access",
+      "title": "New Hire Can't Log In",
+      "category": "User Error",
+      "priority": 2,
+      "sla": 2,
+      "flavor": "They started Monday. It's Wednesday. No one told IT.",
+      "breachFlavor": "They've been watching YouTube for three days. On the clock."
+    },
+    {
+      "id": "database_slow",
+      "title": "Database Crawling",
+      "category": "Software",
+      "priority": 1,
+      "sla": 2,
+      "flavor": "Someone ran a SELECT * on the production database.",
+      "breachFlavor": "The query is still running. It's been 4 hours."
+    }
+  ],
+  "late": [
+    {
+      "id": "server_flooding",
+      "title": "Server Room Flooding",
+      "category": "Hardware",
+      "priority": 1,
+      "sla": 1,
+      "flavor": "The AC unit above the rack finally gave up.",
+      "breachFlavor": "The servers are now water-cooled. Not by design."
+    },
+    {
+      "id": "crypto_miner",
+      "title": "Crypto Miner on DC",
+      "category": "Wildcard",
+      "priority": 1,
+      "sla": 1,
+      "flavor": "The intern thought it was a screen saver.",
+      "breachFlavor": "The electric bill just triggered a fraud alert."
+    },
+    {
+      "id": "ceo_kid_broke_prod",
+      "title": "CEO's Kid Broke Prod",
+      "category": "Wildcard",
+      "priority": 1,
+      "sla": 1,
+      "flavor": "He was 'helping' during Take Your Kid to Work Day.",
+      "breachFlavor": "The kid's LinkedIn now says 'Penetration Tester'."
+    },
+    {
+      "id": "comic_sans_emergency",
+      "title": "Comic Sans Emergency",
+      "category": "User Error",
+      "priority": 2,
+      "sla": 2,
+      "flavor": "Karen wants all company emails in Comic Sans. HR is involved.",
+      "breachFlavor": "The brand team is in crisis. Legal has been notified."
+    },
+    {
+      "id": "fax_machine_request",
+      "title": "Fax Machine Request",
+      "category": "Hardware",
+      "priority": 3,
+      "sla": 3,
+      "flavor": "It's 2026. They want a fax machine. They're serious.",
+      "breachFlavor": "They found one on eBay. It's arriving tomorrow."
+    },
+    {
+      "id": "ai_gone_rogue",
+      "title": "AI Chatbot Gone Rogue",
+      "category": "Wildcard",
+      "priority": 1,
+      "sla": 1,
+      "flavor": "The support bot is telling customers to 'try turning off capitalism.'",
+      "breachFlavor": "It's now writing its own release notes."
+    },
+    {
+      "id": "everything_dns",
+      "title": "It's Always DNS",
+      "category": "Network",
+      "priority": 1,
+      "sla": 1,
+      "flavor": "You checked everything else first. It was DNS.",
+      "breachFlavor": "You could have fixed this 2 hours ago if you'd checked DNS first."
+    },
+    {
+      "id": "intern_admin",
+      "title": "Intern Has Admin Access",
+      "category": "Wildcard",
+      "priority": 1,
+      "sla": 1,
+      "flavor": "They've had domain admin since orientation. Nobody noticed.",
+      "breachFlavor": "They reorganized the OU structure 'to be more logical.'"
+    }
+  ]
+}

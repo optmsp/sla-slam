@@ -1,0 +1,74 @@
+{
+  "serviceManager": {
+    "id": "serviceManager",
+    "name": "Service Manager",
+    "tagline": "You see the big picture.",
+    "color": "#4a90d9",
+    "startingDeck": [
+      "acknowledge", "acknowledge",
+      "basicTroubleshoot",
+      "updateClient",
+      "reprioritize",
+      "escalateToTier2",
+      "setExpectations",
+      "acknowledge",
+      "basicTroubleshoot",
+      "updateClient"
+    ],
+    "description": "Strategic board management. Swap timers, set expectations, escalate efficiently. Weakness: can't handle P1s directly."
+  },
+  "dispatcher": {
+    "id": "dispatcher",
+    "name": "Dispatcher",
+    "tagline": "You keep the machine running.",
+    "color": "#50c878",
+    "startingDeck": [
+      "acknowledge", "acknowledge",
+      "basicTroubleshoot",
+      "updateClient",
+      "reassign",
+      "escalate",
+      "stackAndBatch",
+      "acknowledge",
+      "basicTroubleshoot",
+      "updateClient"
+    ],
+    "description": "Efficiency and combos. Queue tickets, batch resolves, downgrade priorities. Weakness: lower individual resolve power."
+  },
+  "tech": {
+    "id": "tech",
+    "name": "Tech",
+    "tagline": "You fix things. Personally.",
+    "color": "#e07c24",
+    "startingDeck": [
+      "acknowledge", "acknowledge",
+      "basicTroubleshoot",
+      "updateClient",
+      "remoteIn",
+      "googleIt",
+      "percussiveMaintenance",
+      "acknowledge",
+      "basicTroubleshoot",
+      "updateClient"
+    ],
+    "description": "High single-target firepower. Remote in, percussive maintenance, risky googling. Weakness: gets overwhelmed by volume."
+  },
+  "owner": {
+    "id": "owner",
+    "name": "Owner",
+    "tagline": "You write the checks.",
+    "color": "#9b59b6",
+    "startingDeck": [
+      "acknowledge", "acknowledge",
+      "basicTroubleshoot",
+      "updateClient",
+      "throwMoney",
+      "hireContractor",
+      "apologize",
+      "acknowledge",
+      "basicTroubleshoot",
+      "updateClient"
+    ],
+    "description": "Powerful but expensive. Throw money, hire help, apologize profusely. Weakness: budget is a second lose condition."
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "acknowledge": {
+    "id": "acknowledge",
+    "name": "Acknowledge",
+    "description": "+1 SLA round to one ticket",
+    "type": "basic",
+    "color": "#5dade2",
+    "effect": "addSLA",
+    "value": 1
+  },
+  "basicTroubleshoot": {
+    "id": "basicTroubleshoot",
+    "name": "Basic Troubleshoot",
+    "description": "Resolves any P3",
+    "type": "basic",
+    "color": "#58d68d",
+    "effect": "resolve",
+    "condition": { "maxPriority": 3 }
+  },
+  "updateClient": {
+    "id": "updateClient",
+    "name": "Update Client",
+    "description": "Prevents satisfaction loss from one SLA breach this round",
+    "type": "basic",
+    "color": "#f4d03f",
+    "effect": "shieldBreach",
+    "value": 1
+  },
+  "reprioritize": {
+    "id": "reprioritize",
+    "name": "Reprioritize",
+    "description": "Swap SLA timers between two tickets",
+    "type": "signature",
+    "role": "serviceManager",
+    "color": "#4a90d9",
+    "effect": "swapSLA",
+    "targetCount": 2
+  },
+  "escalateToTier2": {
+    "id": "escalateToTier2",
+    "name": "Escalate to Tier 2",
+    "description": "Instantly resolve a P2 or lower",
+    "type": "signature",
+    "role": "serviceManager",
+    "color": "#4a90d9",
+    "effect": "resolve",
+    "condition": { "maxPriority": 2 }
+  },
+  "setExpectations": {
+    "id": "setExpectations",
+    "name": "Set Expectations",
+    "description": "+1 round to ALL active SLA clocks",
+    "type": "signature",
+    "role": "serviceManager",
+    "color": "#4a90d9",
+    "effect": "addSLAAll",
+    "value": 1
+  },
+  "reassign": {
+    "id": "reassign",
+    "name": "Reassign",
+    "description": "Ticket auto-resolves next round",
+    "type": "signature",
+    "role": "dispatcher",
+    "color": "#50c878",
+    "effect": "autoResolve",
+    "delay": 1
+  },
+  "escalate": {
+    "id": "escalate",
+    "name": "Escalate",
+    "description": "Downgrade ticket priority by 1",
+    "type": "signature",
+    "role": "dispatcher",
+    "color": "#50c878",
+    "effect": "downgradePriority",
+    "value": 1
+  },
+  "stackAndBatch": {
+    "id": "stackAndBatch",
+    "name": "Stack & Batch",
+    "description": "Resolve two same-category tickets",
+    "type": "signature",
+    "role": "dispatcher",
+    "color": "#50c878",
+    "effect": "batchResolve",
+    "targetCount": 2,
+    "condition": { "sameCategory": true }
+  },
+  "remoteIn": {
+    "id": "remoteIn",
+    "name": "Remote In",
+    "description": "Instantly resolve any P2/P3",
+    "type": "signature",
+    "role": "tech",
+    "color": "#e07c24",
+    "effect": "resolve",
+    "condition": { "maxPriority": 2 }
+  },
+  "googleIt": {
+    "id": "googleIt",
+    "name": "Google It",
+    "description": "70% resolve / 30% makes it worse",
+    "type": "signature",
+    "role": "tech",
+    "color": "#e07c24",
+    "effect": "gamble",
+    "successRate": 0.7,
+    "successEffect": "resolve",
+    "failEffect": "reduceSLA",
+    "failValue": 1
+  },
+  "percussiveMaintenance": {
+    "id": "percussiveMaintenance",
+    "name": "Percussive Maintenance",
+    "description": "Resolve any Hardware ticket instantly",
+    "type": "signature",
+    "role": "tech",
+    "color": "#e07c24",
+    "effect": "resolve",
+    "condition": { "category": "Hardware" }
+  },
+  "throwMoney": {
+    "id": "throwMoney",
+    "name": "Throw Money At It",
+    "description": "Resolve any ticket (costs 20 budget)",
+    "type": "signature",
+    "role": "owner",
+    "color": "#9b59b6",
+    "effect": "resolve",
+    "budgetCost": 20
+  },
+  "hireContractor": {
+    "id": "hireContractor",
+    "name": "Hire Contractor",
+    "description": "Draw +1 extra card for 2 rounds (costs 15 budget)",
+    "type": "signature",
+    "role": "owner",
+    "color": "#9b59b6",
+    "effect": "bonusDraw",
+    "value": 1,
+    "duration": 2,
+    "budgetCost": 15
+  },
+  "apologize": {
+    "id": "apologize",
+    "name": "Apologize Profusely",
+    "description": "Restore 15 satisfaction, doesn't resolve ticket",
+    "type": "signature",
+    "role": "owner",
+    "color": "#9b59b6",
+    "effect": "restoreSatisfaction",
+    "value": 15
+  }
+}
